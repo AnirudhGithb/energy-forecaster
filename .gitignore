@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.streamlit/secrets.toml
+.DS_Store
+# Third-party dataset: download it yourself (see README). Only the small sample is committed.
+data/india_electricity_load.csv
+data/hourly.csv
